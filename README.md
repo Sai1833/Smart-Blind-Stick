@@ -101,64 +101,11 @@ The result is a low-cost, easy-to-build, and highly practical assistive device t
 |----------------|-----------------|-----------------|
 | ![Concept](AI_Generated_img01.jpg) | ![Circuit](Circuit_Diagram_img01.jpg) | ![Final 1](Final_Output_img01.jpg) |
 
-| Real-world Testing | Flowchart | Simulation |
-|--------------------|-----------|------------|
+| Real-world Testing | Flowchart | 
+|--------------------|-----------|
 | ![Testing](Final_Output_img02.jpg) | ![Flow](Flow_chat_img_01.jpg) |
 
 > Real hardware testing videos and Tinkercad simulation are included in the repository.
-
----
-
-## 💻 Firmware Overview
-
-
-// Pin Definitions
-const int trigPin = 9;
-const int echoPin = 10;
-const int moisturePin = A0;
-const int motorPin = 3;     // Vibration motor via transistor
-const int buzzerPin = 5;
-
-const int moistureThreshold = 600;
-
-void setup() {
-  Serial.begin(9600);
-  pinMode(trigPin, OUTPUT);
-  pinMode(echoPin, INPUT);
-  pinMode(motorPin, OUTPUT);
-  pinMode(buzzerPin, OUTPUT);
-}
-
-void loop() {
-  // Ultrasonic distance calculation
-  digitalWrite(trigPin, LOW);
-  delayMicroseconds(2);
-  digitalWrite(trigPin, HIGH);
-  delayMicroseconds(10);
-  digitalWrite(trigPin, LOW);
-
-  long duration = pulseIn(echoPin, HIGH);
-  int distance = duration * 0.034 / 2;
-
-  // Obstacle → Vibration
-  if (distance > 0 && distance < 30) {
-    digitalWrite(motorPin, HIGH);
-  } else {
-    digitalWrite(motorPin, LOW);
-  }
-
-  // Wet surface → Buzzer
-  int moistureValue = analogRead(moisturePin);
-  if (moistureValue > moistureThreshold) {
-    digitalWrite(buzzerPin, HIGH);
-  } else {
-    digitalWrite(buzzerPin, LOW);
-  }
-
-  delay(500);
-}
-
-Full source code is available in `Code.pdf`.
 
 ---
 
