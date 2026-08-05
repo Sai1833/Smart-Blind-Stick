@@ -103,7 +103,7 @@ The result is a low-cost, easy-to-build, and highly practical assistive device t
 
 | Real-world Testing | Flowchart | Simulation |
 |--------------------|-----------|------------|
-| ![Testing](Final_Output_img02.jpg) | ![Flow](Flow_chat_img_01.jpg) | ![Sim](Simulation_video_01.mp4) |
+| ![Testing](Final_Output_img02.jpg) | ![Flow](Flow_chat_img_01.jpg) |
 
 > Real hardware testing videos and Tinkercad simulation are included in the repository.
 
@@ -159,27 +159,6 @@ void loop() {
 }
 
 Full source code is available in `Code.pdf`.
-
----
-
-## 📁 Repository Structure
-
-
-Smart-Blind-Stick/
-├── AI_Generated_img01.jpg          # Concept render
-├── Circuit_Diagram_img01.jpg       # Tinkercad circuit
-├── Code.pdf                        # Complete Arduino code
-├── Final_Output_img01.jpg          # Prototype photos
-├── Final_Output_img02.jpg
-├── Final_Output_img03.jpg
-├── Final_Output_video_01.mp4       # Real testing video
-├── Flow_chat_img_01.jpg            # System flowchart
-├── Simulation_video_01.mp4         # Tinkercad simulation
-├── Smart Blind Stick ppt.pptx      # Project presentation
-├── Smart_Blind_Stick.dox           # Detailed project report
-├── Smart_Blind_Stick.pdf           # Final report (PDF)
-└── README.md
-
 
 ---
 
