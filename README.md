@@ -82,13 +82,9 @@ The result is a low-cost, easy-to-build, and highly practical assistive device t
 
 ## 📸 Project Gallery
 
-| Concept Design | Circuit Diagram | Final Prototype |
+| Concept Design | Circuit Diagram | Real-world Testing |
 |----------------|-----------------|-----------------|
-| ![Concept](AI_Generated_img01.jpg) | ![Circuit](Circuit_Diagram_img01.jpg) | ![Final 1](Final_Output_img01.jpg) |
-
-| Real-world Testing | Flowchart | 
-|--------------------|-----------|
-| ![Testing](Final_Output_img02.jpg) | ![Flow](Flow_chat_img_01.jpg) |
+| ![Concept](AI_Generated_img01.jpg) | ![Circuit](Circuit_Diagram_img01.jpg) | ![Testing](Final_Output_img02.jpg) |
 
 > Real hardware testing videos and Tinkercad simulation are included in the repository.
 
