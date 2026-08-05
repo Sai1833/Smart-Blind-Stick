@@ -60,17 +60,18 @@ The result is a low-cost, easy-to-build, and highly practical assistive device t
 ---
 
 ## 🔄 How It Works
-flowchart TD
-    A[SMART BLIND STICK] --> B[Distance Measurement<br/>HC-SR04 Ultrasonic]
-    B --> C{Distance < 30 cm?}
-    C -->|Yes| D[Trigger Vibration Motor]
-    C -->|No| E[No Action]
-    D --> F[Check Moisture Sensor]
-    E --> F
-    F --> G{Water Detected?<br/>Moisture > 600}
-    G -->|Yes| H[Activate Buzzer]
-    G -->|No| I[No Action]
 
+<p align="center">
+  <img src="Flow_chat_img_01.jpg" width="500" alt="System Flowchart"/>
+</p>
+
+**Working Principle**
+
+1. The **HC-SR04 Ultrasonic Sensor** continuously measures the distance to the nearest obstacle.
+2. If the distance is **less than 30 cm**, the **Vibration Motor** is activated to give haptic feedback.
+3. At the same time, the **YL-69 Moisture Sensor** checks for wet surfaces.
+4. If the moisture value is **greater than 600**, the **Buzzer** is turned ON.
+5. Both alerts work **independently** and can be triggered at the same time.
 
 **Logic Summary**
 - Distance < 30 cm → Vibration Motor ON  
